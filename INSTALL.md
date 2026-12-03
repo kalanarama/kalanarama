@@ -102,7 +102,13 @@ git diff
 
 Saat penyerahan V4, akun GitHub terautentikasi adalah `kalanarama`, dengan izin **admin** dan **push** pada repository tujuan. Checkout publikasi disiapkan dengan nama **sun** serta alamat noreply berbasis ID akun **kalanarama**, untuk author dan committer. Sebelum memperbarui branch utama, cocokkan kedua identitas commit dengan akun pemilik. Publikasi awal memerlukan persetujuan pemilik.
 
-Workflow `Refresh SUN profile` dapat dijalankan dari tab **Actions** setelah dipasang. Jadwal otomatisnya pukul **01.23, 07.23, 13.23 dan 19.23 WIB**. Ia juga bereaksi terhadap perubahan konfigurasi atau generator. Workflow memiliki izin `contents: write`, memakai token bawaan Actions untuk pembacaan REST, lalu menyimpan hasil yang berubah ke **`sun-assets`** sebagai `github-actions[bot]`. README profil di `main` menampilkan gambar dari branch itu. Repo publik baru masuk ke statistik pada refresh berikutnya. Saat pemilik mengganti pilihan proyek, jalankan generator dan sertakan README beserta konfigurasi dalam commit pemilik agar tautan kartu ikut diperbarui. Token hanya diteruskan ke API GitHub. [Workflow](.github/workflows/update.yml)
+Workflow `Refresh SUN profile` memeriksa GitHub **setiap lima menit**, pada menit 03, 08, hingga 58 tiap jam. Perubahan konfigurasi atau generator juga memicu pemeriksaan, dan pemilik dapat menjalankannya dari tab **Actions**. GitHub dapat menunda jadwal saat sibuk. Hitungan kontribusi memakai 365 tanggal dari kalender publik GitHub sampai hari ini dalam WIB (`contribution_timezone`).
+
+Setiap pemeriksaan dimulai dari snapshot terakhir di `sun-assets`. Statistik, bahasa, proyek pilihan, aktivitas, delapan commit terbaru, dan foto diperiksa dengan token bawaan Actions. Permintaan bahasa digabungkan, sedangkan permintaan GET memakai validator HTTP bila tersedia. Bila API membatasi atau gagal melengkapi data, profil tetap menyajikan snapshot lengkap terakhir. Waktu tunggu yang diberikan GitHub disimpan di cache Actions.
+
+Statistik dan SVG yang terdampak terbit lebih dulu. Kota dan arcade mengikuti kalender, sedangkan tata surya mengikuti foto, satelit, dan jumlah meteor yang ditampilkan. Commit terbaru langsung tersedia dalam `data/public.json` di `sun-assets`. Terminal hero menggunakan data itu saat render berikutnya, setelah enam jam sejak render terakhir jika isi terminal berubah. Perubahan ilustrasi atau renderer hero serta hilangnya file hero memicu render pada pemeriksaan berikutnya.
+
+Workflow berjalan bergiliran pada runner standar GitHub untuk repository publik. Hasil yang berubah disimpan ke `sun-assets` sebagai `github-actions[bot]`. Pemeriksaan dengan hasil identik selesai tanpa commit. README di `main` merujuk gambar di branch aset. Saat mengubah daftar proyek manual, sertakan README dan konfigurasi dalam commit pemilik agar tautan kartunya ikut berubah. [Workflow](.github/workflows/update.yml)
 
 ## Pemeriksaan V4
 

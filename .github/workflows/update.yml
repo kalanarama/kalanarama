@@ -2,7 +2,7 @@ name: Refresh SUN profile
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '3-58/5 * * * *'
   push:
     branches: [main]
     paths:
@@ -10,8 +10,9 @@ on:
       - 'generate.py'
       - 'studio/**'
       - 'art/**'
-      - 'requirements.txt'
+      - 'requirements*.txt'
       - '.github/workflows/update.yml'
+      - '.github/workflows/refresh-assets.sh'
 
 permissions:
   contents: write
@@ -29,34 +30,40 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
-      - run: python -m pip install -r requirements.txt
-      - name: Build verified public profile
+          cache-dependency-path: 'requirements*.txt'
+      - name: Install lightweight renderer
+        run: python -m pip install -r requirements-profile.txt
+      - name: Open last published snapshot
+        run: bash .github/workflows/refresh-assets.sh prepare
+      - name: Restore conditional GitHub responses
+        id: restore
+        uses: actions/cache/restore@v5
+        with:
+          path: ${{ runner.temp }}/sun-http
+          key: sun-poll-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: sun-poll-v1-
+      - name: Refresh data and changed SVGs
+        id: data
         env:
           SUN_READ_TOKEN: ${{ github.token }}
-        run: python generate.py --actions-auth
-      - name: Publish refreshed images on sun-assets
-        shell: bash
+        run: python -m studio.refresh data "$RUNNER_TEMP/sun-assets" "$RUNNER_TEMP/sun-http"
+      - name: Publish changed data on sun-assets
+        if: steps.data.outputs.collected == 'true'
+        run: bash .github/workflows/refresh-assets.sh data
+      - name: Render hero when due
+        id: hero
+        if: steps.data.outputs.hero_due == 'true'
         run: |
-          set -euo pipefail
-          output="$RUNNER_TEMP/sun-assets"
-          asset_ref='refs/heads/sun-assets'
-          previous=$(git ls-remote --heads origin "$asset_ref")
-          parent=HEAD
-          if [[ -n "$previous" ]]; then
-            git fetch --no-tags --depth=1 origin "$asset_ref"
-            parent=FETCH_HEAD
-          fi
-          git worktree add --detach "$output" "$parent"
-          for directory in assets data art/logos art/skill-icons; do
-            mkdir -p "$output/$directory"
-            rsync -a --delete "$directory/" "$output/$directory/"
-          done
-          install -D -m 0644 preview/index.html "$output/preview/index.html"
-          cp README.md "$output/README.md"
-          git -C "$output" add -- assets data preview/index.html README.md art/logos art/skill-icons
-          if ! git -C "$output" diff --cached --quiet; then
-            git -C "$output" -c user.name='github-actions[bot]' \
-              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m "Refresh public profile artwork and activity"
-          fi
-          git -C "$output" push origin "HEAD:$asset_ref"
+          python -m pip install -r requirements.txt
+          python -m studio.refresh hero "$RUNNER_TEMP/sun-assets" "$RUNNER_TEMP/sun-http"
+      - name: Publish changed hero on sun-assets
+        if: steps.data.outputs.hero_due == 'true'
+        run: bash .github/workflows/refresh-assets.sh hero
+      - name: Save updated HTTP validators and retry state
+        if: >-
+          !cancelled() && (steps.data.outputs.http_changed == 'true' ||
+          steps.data.outputs.cache_changed == 'true' || steps.hero.outputs.cache_changed == 'true')
+        uses: actions/cache/save@v5
+        with:
+          path: ${{ runner.temp }}/sun-http
+          key: sun-poll-v1-${{ github.run_id }}-${{ github.run_attempt }}

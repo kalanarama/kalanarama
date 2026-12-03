@@ -252,28 +252,28 @@ def readme(cfg, d, *, published=False):
     return markup
 
 
-def render_vectors(cfg, d, avatar, dest):
+def render_vectors(cfg, d, avatar, dest, only=None):
     uri = g.data_uri(avatar, "image/png")
 
-    def put(name, value):
-        (dest / name).write_text(value + "\n", encoding="utf-8")
+    def put(name, render, *args):
+        if only is None or name in only:
+            (dest / name).write_text(render(*args) + "\n", encoding="utf-8")
 
     for mobile in (False, True):
         variant = "-mobile" if mobile else ""
-        put("about" + variant + ".svg", g.about(cfg, uri, mobile))
-        put("stats" + variant + ".svg", g.statistics(d, mobile))
-        put("city" + variant + ".svg", scenes.city(d, mobile))
+        put("about" + variant + ".svg", g.about, cfg, uri, mobile)
+        put("stats" + variant + ".svg", g.statistics, d, mobile)
+        put("city" + variant + ".svg", scenes.city, d, mobile)
         for motion in (True, False):
             suffix = variant + ("" if motion else "-still") + ".svg"
-            put("solar" + suffix, solar.render(cfg, d, uri, mobile, motion))
-            put("arcade" + suffix, scenes.arcade(d, mobile, motion))
-            put("divider" + suffix, arsenal.divider(mobile, motion))
-    _, logos = arsenal.logos(cfg)
-    put("arsenal.svg", logos)
+            put("solar" + suffix, solar.render, cfg, d, uri, mobile, motion)
+            put("arcade" + suffix, scenes.arcade, d, mobile, motion)
+            put("divider" + suffix, arsenal.divider, mobile, motion)
+    put("arsenal.svg", lambda: arsenal.logos(cfg)[1])
     for i, spec in enumerate(arsenal.badges(cfg), 1):
-        put(f"badge-{i}.svg", arsenal.badge_spec(spec)[2])
+        put(f"badge-{i}.svg", lambda item: arsenal.badge_spec(item)[2], spec)
     for j, r in enumerate(prepare_projects(cfg, d), 1):
-        put(f"project-{j}.svg", g.project(cfg, r))
+        put(f"project-{j}.svg", g.project, cfg, r)
 
 
 def preview(cfg, d, asset_dir, standalone=False):
