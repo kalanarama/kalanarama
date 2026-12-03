@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "username": "kalanarama",
   "avatar_url": "https://avatars.githubusercontent.com/u/196208651?v=4",
   "followers": 3,
@@ -208,10 +208,10 @@
   ],
   "repo_bytes": {
     "kalanarama/bintang-sport-system": {
-      "Blade": 339057,
       "PHP": 139153,
+      "CSS": 152,
       "JavaScript": 529,
-      "CSS": 152
+      "Blade": 339057
     },
     "kalanarama/Eksperimen_SML_Nia-Ramadani": {
       "Jupyter Notebook": 347311,
@@ -226,9 +226,9 @@
       "CSS": 1265
     },
     "kalanarama/LearnjQuery_4A_0702": {
+      "HTML": 1554,
       "JavaScript": 3886,
-      "CSS": 2625,
-      "HTML": 1554
+      "CSS": 2625
     },
     "kalanarama/lumiere-wedding-web": {
       "HTML": 26691,
@@ -236,56 +236,56 @@
       "JavaScript": 4595
     },
     "kalanarama/pemrograman-mobile-task-1": {
-      "C++": 25197,
-      "CMake": 19756,
-      "Dart": 7698,
-      "Swift": 2036,
-      "HTML": 1543,
-      "C": 1488,
       "Kotlin": 132,
-      "Objective-C": 38
+      "Swift": 2036,
+      "Objective-C": 38,
+      "Dart": 7698,
+      "CMake": 19756,
+      "C++": 25197,
+      "C": 1488,
+      "HTML": 1543
     },
     "kalanarama/pemrograman-mobile-task-2": {
-      "C++": 25203,
-      "CMake": 19764,
-      "Dart": 15059,
-      "Swift": 2036,
-      "HTML": 1545,
-      "C": 1488,
       "Kotlin": 134,
-      "Objective-C": 38
+      "Swift": 2036,
+      "Objective-C": 38,
+      "Dart": 15059,
+      "CMake": 19764,
+      "C++": 25203,
+      "C": 1488,
+      "HTML": 1545
     },
     "kalanarama/pemrograman-mobile-task-3": {
-      "Dart": 44318,
-      "C++": 25209,
-      "CMake": 19772,
-      "Swift": 2036,
-      "HTML": 1549,
-      "C": 1488,
       "Kotlin": 136,
-      "Objective-C": 38
+      "Swift": 2036,
+      "Objective-C": 38,
+      "Dart": 44318,
+      "CMake": 19772,
+      "C++": 25209,
+      "C": 1488,
+      "HTML": 1549
     },
     "kalanarama/portal-berita-laravel": {
-      "Blade": 113843,
       "PHP": 71923,
+      "CSS": 390,
       "JavaScript": 458,
-      "CSS": 390
+      "Blade": 113843
     },
     "kalanarama/root-facts-final": {
+      "HTML": 2208,
       "JavaScript": 32682,
-      "CSS": 12992,
-      "HTML": 2208
+      "CSS": 12992
     },
     "kalanarama/TaskPilotAI": {
-      "JavaScript": 29128,
       "Python": 27417,
       "CSS": 24084,
-      "HTML": 18515
+      "HTML": 18515,
+      "JavaScript": 29128
     },
     "kalanarama/TodoWeb_4A_0702": {
+      "HTML": 1461,
       "JavaScript": 4771,
-      "CSS": 2625,
-      "HTML": 1461
+      "CSS": 2625
     },
     "kalanarama/tugas-2-transformasi-2d": {
       "Python": 7939
@@ -327,6 +327,12 @@
   "commits": [
     {
       "repo": "kalanarama/kalanarama",
+      "sha": "cfbb3a3235768dbc35793832627e4117b0d890ab",
+      "message": "Refresh public profile data every five minutes",
+      "date": "2026-12-03T18:09:11Z"
+    },
+    {
+      "repo": "kalanarama/kalanarama",
       "sha": "f79263bfb511272934d1299a5c92694dc44b75e8",
       "message": "Update profile workflow actions to Node.js 24",
       "date": "2026-12-03T17:46:14Z"
@@ -366,16 +372,9 @@
       "sha": "c0b3a81b379834e22b1a84ac453771bd41e36117",
       "message": "add dart file task 3",
       "date": "2026-11-02T13:26:03Z"
-    },
-    {
-      "repo": "kalanarama/pemrograman-mobile-task-3",
-      "sha": "53c937a6cbf48d76216f0f86413285c79fbb6af6",
-      "message": "add taks 3",
-      "date": "2026-11-02T13:25:04Z"
     }
   ],
   "days": {
-    "2025-12-04": 0,
     "2025-12-05": 0,
     "2025-12-06": 0,
     "2025-12-07": 0,
@@ -739,6 +738,7 @@
     "2026-11-30": 1,
     "2026-12-01": 0,
     "2026-12-02": 0,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-04": 3
   }
 }
