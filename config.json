@@ -1,0 +1,178 @@
+{
+  "username": "kalanarama",
+  "display_name": "sun",
+  "bio": "Exploring technology, building projects, and learning through code.",
+  "featured_mode": "manual",
+  "featured_limit": 4,
+  "featured": [
+    "kalanarama/bintang-sport-system",
+    "kalanarama/TaskPilotAI",
+    "arsenicbreaker/skillShare",
+    "kalanarama/root-facts-final"
+  ],
+  "descriptions_if_empty": {
+    "arsenicbreaker/skillShare": "Find study partners and exchange skills with other students.",
+    "kalanarama/root-facts-final": "Identify vegetables with a camera and discover facts about them."
+  },
+  "technology": [
+    {
+      "name": "Java",
+      "icon": "skill:Java-Dark",
+      "orbit": 1,
+      "color": "#f29360",
+      "badge": {
+        "label": "JAVA",
+        "color": "#a33820"
+      },
+      "github_language": "Java"
+    },
+    {
+      "name": "Python",
+      "icon": "skill:Python-Dark",
+      "orbit": 1,
+      "color": "#5795ca",
+      "badge": {
+        "label": "PYTHON",
+        "color": "#31658b"
+      },
+      "github_language": "Python"
+    },
+    {
+      "name": "PHP",
+      "icon": "skill:PHP-Dark",
+      "orbit": 1,
+      "color": "#9297d0",
+      "badge": {
+        "label": "PHP",
+        "color": "#565c92"
+      },
+      "github_language": "PHP"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "skill:JavaScript",
+      "orbit": 1,
+      "color": "#efd057",
+      "badge": {
+        "label": "JAVASCRIPT",
+        "color": "#f3dc57"
+      },
+      "github_language": "JavaScript"
+    },
+    {
+      "name": "Dart",
+      "icon": "skill:Dart-Dark",
+      "orbit": 1,
+      "color": "#60cce1",
+      "badge": {
+        "label": "DART",
+        "color": "#056b72"
+      },
+      "github_language": "Dart"
+    },
+    {
+      "name": "HTML5",
+      "icon": "skill:HTML",
+      "orbit": 2,
+      "color": "#ef794b",
+      "badge": {
+        "label": "HTML",
+        "color": "#bd3f1e"
+      },
+      "github_language": "HTML"
+    },
+    {
+      "name": "CSS3",
+      "icon": "skill:CSS",
+      "orbit": 2,
+      "color": "#609ff1",
+      "badge": {
+        "label": "CSS",
+        "color": "#205eab"
+      },
+      "github_language": "CSS"
+    },
+    {
+      "name": "Laravel",
+      "icon": "skill:Laravel-Dark",
+      "orbit": 2,
+      "color": "#fa6a64"
+    },
+    {
+      "name": "Flutter",
+      "icon": "skill:Flutter-Dark",
+      "orbit": 2,
+      "color": "#65ccec"
+    },
+    {
+      "name": "Bootstrap",
+      "icon": "skill:Bootstrap",
+      "orbit": 2,
+      "color": "#a47afa"
+    },
+    {
+      "name": "jQuery",
+      "icon": "skill:JQuery",
+      "orbit": 2,
+      "color": "#54a2d0"
+    },
+    {
+      "name": "MySQL",
+      "icon": "skill:MySQL-Dark",
+      "orbit": 3,
+      "color": "#5fa2c1"
+    },
+    {
+      "name": "NumPy",
+      "icon": "devicon:numpy",
+      "orbit": 3,
+      "color": "#70bdde"
+    },
+    {
+      "name": "Pygame",
+      "icon": "bundled:Pygame",
+      "orbit": 3,
+      "color": "#d9cd56"
+    },
+    {
+      "name": "Git",
+      "icon": "skill:Git",
+      "orbit": 4,
+      "color": "#fa846e"
+    },
+    {
+      "name": "GitHub",
+      "icon": "skill:Github-Dark",
+      "orbit": 4,
+      "color": "#b6bbd3"
+    },
+    {
+      "name": "Visual Studio Code",
+      "icon": "skill:VSCode-Dark",
+      "orbit": 4,
+      "color": "#56ace8"
+    },
+    {
+      "name": "Android Studio",
+      "icon": "bundled:AndroidStudio-Dark",
+      "orbit": 4,
+      "color": "#81d4b1"
+    },
+    {
+      "name": "Jupyter Notebook",
+      "icon": "devicon:jupyter",
+      "orbit": 3,
+      "color": "#f5a260",
+      "github_language": "Jupyter Notebook"
+    },
+    {
+      "name": "Figma",
+      "icon": "skill:Figma-Dark",
+      "orbit": 4,
+      "color": "#ca96e4"
+    }
+  ],
+  "contacts": {
+    "GitHub": "https://github.com/kalanarama"
+  }
+}

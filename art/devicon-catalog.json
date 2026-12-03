@@ -1,0 +1,1894 @@
+{
+ "threedsmax": [
+  "original",
+  "#37a5cc"
+ ],
+ "aarch64": [
+  "original",
+  "#16358C"
+ ],
+ "adonisjs": [
+  "original",
+  "#5A45FF"
+ ],
+ "aftereffects": [
+  "original",
+  "#1F0740"
+ ],
+ "akka": [
+  "original",
+  "#15a9ce"
+ ],
+ "algolia": [
+  "original",
+  "#003dff"
+ ],
+ "alpinejs": [
+  "original",
+  "#2d3441"
+ ],
+ "amazonwebservices": [
+  "original-wordmark",
+  "#f90"
+ ],
+ "anaconda": [
+  "original",
+  "#3eb049"
+ ],
+ "android": [
+  "original",
+  "#A4C439"
+ ],
+ "androidstudio": [
+  "original",
+  "#4285F4"
+ ],
+ "angular": [
+  "original",
+  "#FFFFFF"
+ ],
+ "angularjs": [
+  "original",
+  "#c4473a"
+ ],
+ "angularmaterial": [
+  "original",
+  "#ffa726"
+ ],
+ "ansible": [
+  "original",
+  "#1A1918"
+ ],
+ "antdesign": [
+  "original",
+  "#0073bb"
+ ],
+ "apache": [
+  "original",
+  "#cb2533"
+ ],
+ "apacheairflow": [
+  "original",
+  "#017cee"
+ ],
+ "apachekafka": [
+  "original",
+  "#231f20"
+ ],
+ "apachespark": [
+  "original",
+  "#e15919"
+ ],
+ "apl": [
+  "original",
+  "#24a148"
+ ],
+ "appcelerator": [
+  "original",
+  "#ac162c"
+ ],
+ "apple": [
+  "original",
+  "#000000"
+ ],
+ "appwrite": [
+  "original",
+  "#f02e65"
+ ],
+ "archlinux": [
+  "original",
+  "#1791cf"
+ ],
+ "arduino": [
+  "original",
+  "#00979d"
+ ],
+ "argocd": [
+  "original",
+  "#ef7b4d"
+ ],
+ "astro": [
+  "original",
+  "#ff5d01"
+ ],
+ "atom": [
+  "original",
+  "#67595D"
+ ],
+ "awk": [
+  "original-wordmark",
+  "#0a094d"
+ ],
+ "axios": [
+  "plain",
+  "#5a29e4"
+ ],
+ "azure": [
+  "original",
+  "#0089D6"
+ ],
+ "azuredevops": [
+  "original",
+  "#0078d4"
+ ],
+ "azuresqldatabase": [
+  "original",
+  "#005ba1"
+ ],
+ "babel": [
+  "original",
+  "#f9dc3e"
+ ],
+ "backbonejs": [
+  "original",
+  "#002A41"
+ ],
+ "ballerina": [
+  "original",
+  "#46C0BC"
+ ],
+ "bamboo": [
+  "original",
+  "#1068e2"
+ ],
+ "bash": [
+  "original",
+  "#293138"
+ ],
+ "beats": [
+  "original",
+  "#07c"
+ ],
+ "behance": [
+  "original",
+  "#0071e0"
+ ],
+ "bitbucket": [
+  "original",
+  "#205081"
+ ],
+ "blazor": [
+  "original",
+  "#5c2d91"
+ ],
+ "blender": [
+  "original",
+  "#DC7B2E"
+ ],
+ "bootstrap": [
+  "original",
+  "#712cf9"
+ ],
+ "bower": [
+  "original",
+  "#ef5734"
+ ],
+ "browserstack": [
+  "original",
+  "#0070f0"
+ ],
+ "bulma": [
+  "plain",
+  "#00d1b2"
+ ],
+ "bun": [
+  "original",
+  "#FBF0DF"
+ ],
+ "c": [
+  "original",
+  "#03599c"
+ ],
+ "cairo": [
+  "original",
+  "#f39914"
+ ],
+ "cakephp": [
+  "original",
+  "#D43D44"
+ ],
+ "canva": [
+  "original",
+  "#00C4CC"
+ ],
+ "capacitor": [
+  "original",
+  "#53B9FF"
+ ],
+ "carbon": [
+  "original",
+  "#000000"
+ ],
+ "cassandra": [
+  "original",
+  "#1185b0"
+ ],
+ "centos": [
+  "original",
+  "#932178"
+ ],
+ "ceylon": [
+  "original",
+  "#AB710A"
+ ],
+ "chrome": [
+  "original",
+  "#ce4e4e"
+ ],
+ "circleci": [
+  "plain",
+  "#343434"
+ ],
+ "clarity": [
+  "original",
+  "#13171a"
+ ],
+ "clion": [
+  "original",
+  "#21d789"
+ ],
+ "clojure": [
+  "original",
+  "#5881d8"
+ ],
+ "clojurescript": [
+  "original",
+  "#96ca4b"
+ ],
+ "cloudflare": [
+  "original",
+  "#F38020"
+ ],
+ "cloudflareworkers": [
+  "original",
+  "#ea9344"
+ ],
+ "cmake": [
+  "original",
+  "#0e8a16"
+ ],
+ "codeac": [
+  "original",
+  "#005096"
+ ],
+ "codecov": [
+  "plain",
+  "#e0225c"
+ ],
+ "codeigniter": [
+  "plain",
+  "#ee4323"
+ ],
+ "codepen": [
+  "original",
+  "#000"
+ ],
+ "coffeescript": [
+  "original",
+  "#28334c"
+ ],
+ "composer": [
+  "original",
+  "#000000"
+ ],
+ "confluence": [
+  "original",
+  "#136be6"
+ ],
+ "consul": [
+  "original",
+  "#e03875"
+ ],
+ "contao": [
+  "original",
+  "#f47c00"
+ ],
+ "corejs": [
+  "original",
+  "#000000"
+ ],
+ "cosmosdb": [
+  "original",
+  "#59B3D8"
+ ],
+ "couchbase": [
+  "original",
+  "#EA2328"
+ ],
+ "couchdb": [
+  "original",
+  "#e42528"
+ ],
+ "cplusplus": [
+  "original",
+  "#004482"
+ ],
+ "crystal": [
+  "original",
+  "#000"
+ ],
+ "csharp": [
+  "original",
+  "#68217a"
+ ],
+ "css3": [
+  "original",
+  "#3d8fc6"
+ ],
+ "cucumber": [
+  "plain",
+  "#00a818"
+ ],
+ "cypressio": [
+  "original",
+  "#1b1e2e"
+ ],
+ "d3js": [
+  "original",
+  "#f7974e"
+ ],
+ "dart": [
+  "original",
+  "#00A8E1"
+ ],
+ "datagrip": [
+  "original",
+  "#21d789"
+ ],
+ "dataspell": [
+  "original",
+  "#087cfa"
+ ],
+ "dbeaver": [
+  "original",
+  "#382a24"
+ ],
+ "debian": [
+  "original",
+  "#A80030"
+ ],
+ "denojs": [
+  "original",
+  "#000000"
+ ],
+ "devicon": [
+  "original",
+  "#60BE86"
+ ],
+ "digitalocean": [
+  "original",
+  "#0080FF"
+ ],
+ "discordjs": [
+  "original",
+  "#0c0c14"
+ ],
+ "django": [
+  "plain",
+  "#092e20"
+ ],
+ "djangorest": [
+  "original",
+  "#a30000"
+ ],
+ "docker": [
+  "original",
+  "#019bc6"
+ ],
+ "doctrine": [
+  "original",
+  "#f56d39"
+ ],
+ "dot-net": [
+  "original",
+  "#1384c8"
+ ],
+ "dotnetcore": [
+  "original",
+  "#623697"
+ ],
+ "dreamweaver": [
+  "original",
+  "#470137"
+ ],
+ "dropwizard": [
+  "original",
+  "#24265d"
+ ],
+ "drupal": [
+  "original",
+  "#0073BA"
+ ],
+ "dynamodb": [
+  "original",
+  "#527fff"
+ ],
+ "eclipse": [
+  "original",
+  "#2c2255"
+ ],
+ "ecto": [
+  "original",
+  "#77bf43"
+ ],
+ "elasticsearch": [
+  "original",
+  "#00bfb3"
+ ],
+ "electron": [
+  "original",
+  "#47848f"
+ ],
+ "eleventy": [
+  "original",
+  "#1f1f1f"
+ ],
+ "elixir": [
+  "original",
+  "#380A4D"
+ ],
+ "elm": [
+  "original",
+  "#34495E"
+ ],
+ "emacs": [
+  "original",
+  "#421f5f"
+ ],
+ "embeddedc": [
+  "original",
+  "#444444"
+ ],
+ "ember": [
+  "original",
+  "#E04E39"
+ ],
+ "envoy": [
+  "original",
+  "#e13eaf"
+ ],
+ "erlang": [
+  "original",
+  "#a90533"
+ ],
+ "eslint": [
+  "original",
+  "#4b32c3"
+ ],
+ "express": [
+  "original",
+  "#444"
+ ],
+ "facebook": [
+  "original",
+  "#3d5a98"
+ ],
+ "fastapi": [
+  "original",
+  "#009688"
+ ],
+ "fastify": [
+  "original",
+  "#000000"
+ ],
+ "faunadb": [
+  "original",
+  "#3A1AB6"
+ ],
+ "feathersjs": [
+  "original",
+  "#333333"
+ ],
+ "fedora": [
+  "original",
+  "#294172"
+ ],
+ "figma": [
+  "original",
+  "#f24e1e"
+ ],
+ "filezilla": [
+  "original",
+  "#bb0001"
+ ],
+ "firebase": [
+  "original",
+  "#ffa000"
+ ],
+ "firefox": [
+  "original",
+  "#DD732A"
+ ],
+ "flask": [
+  "original",
+  "#010101"
+ ],
+ "flutter": [
+  "original",
+  "#3FB6D3"
+ ],
+ "fortran": [
+  "original",
+  "#734f96"
+ ],
+ "foundation": [
+  "original",
+  "#008cba"
+ ],
+ "framermotion": [
+  "original",
+  "#000"
+ ],
+ "framework7": [
+  "original",
+  "#ee350f"
+ ],
+ "fsharp": [
+  "original",
+  "#378BBA"
+ ],
+ "gatling": [
+  "original",
+  "#f78557"
+ ],
+ "gatsby": [
+  "original",
+  "#64328B"
+ ],
+ "gazebo": [
+  "original",
+  "#f58113"
+ ],
+ "gcc": [
+  "original",
+  "#ffcfab"
+ ],
+ "gentoo": [
+  "original",
+  "#9991d9"
+ ],
+ "ghost": [
+  "original",
+  "#000000"
+ ],
+ "gimp": [
+  "original",
+  "#716955"
+ ],
+ "git": [
+  "original",
+  "#f34f29"
+ ],
+ "gitbook": [
+  "original",
+  "#346ddb"
+ ],
+ "github": [
+  "original",
+  "#181616"
+ ],
+ "githubactions": [
+  "original",
+  "#2088FF"
+ ],
+ "githubcodespaces": [
+  "original",
+  "#24292e"
+ ],
+ "gitlab": [
+  "original",
+  "#E24329"
+ ],
+ "gitpod": [
+  "original",
+  "#FFA132"
+ ],
+ "gitter": [
+  "plain",
+  "#000000"
+ ],
+ "go": [
+  "original",
+  "#00acd7"
+ ],
+ "godot": [
+  "original",
+  "#478cbf"
+ ],
+ "goland": [
+  "original",
+  "#087cfa"
+ ],
+ "google": [
+  "original",
+  "#587dbd"
+ ],
+ "googlecloud": [
+  "original",
+  "#557ebf"
+ ],
+ "gradle": [
+  "original",
+  "#02303a"
+ ],
+ "grafana": [
+  "original",
+  "#f7a525"
+ ],
+ "grails": [
+  "original",
+  "#feb571"
+ ],
+ "graphql": [
+  "plain",
+  "#e434aa"
+ ],
+ "groovy": [
+  "original",
+  "#619cbc"
+ ],
+ "grpc": [
+  "original",
+  "#00b0ad"
+ ],
+ "grunt": [
+  "original",
+  "#fcaa1a"
+ ],
+ "gulp": [
+  "plain",
+  "#eb4a4b"
+ ],
+ "hadoop": [
+  "original",
+  "#ffff00"
+ ],
+ "handlebars": [
+  "original",
+  "#000000"
+ ],
+ "hardhat": [
+  "original",
+  "#fff100"
+ ],
+ "harvester": [
+  "original",
+  "#00A580"
+ ],
+ "haskell": [
+  "original",
+  "#5E5185"
+ ],
+ "haxe": [
+  "original",
+  "#EA8220"
+ ],
+ "helm": [
+  "original",
+  "#0F1689"
+ ],
+ "heroku": [
+  "original",
+  "#6762a6"
+ ],
+ "hibernate": [
+  "original",
+  "#bcae79"
+ ],
+ "homebrew": [
+  "original",
+  "#fbb040"
+ ],
+ "html5": [
+  "original",
+  "#e54d26"
+ ],
+ "hugo": [
+  "original",
+  "#FF4088"
+ ],
+ "ie10": [
+  "original",
+  "#1EBBEE"
+ ],
+ "ifttt": [
+  "original",
+  "#000"
+ ],
+ "illustrator": [
+  "plain",
+  "#faa625"
+ ],
+ "influxdb": [
+  "original",
+  "#020a47"
+ ],
+ "inkscape": [
+  "original",
+  "#000000"
+ ],
+ "insomnia": [
+  "original",
+  "#4000bf"
+ ],
+ "intellij": [
+  "original",
+  "#087cfa"
+ ],
+ "ionic": [
+  "original",
+  "#4e8ef7"
+ ],
+ "jaegertracing": [
+  "original",
+  "#67cfe3"
+ ],
+ "jamstack": [
+  "original",
+  "#F0047F"
+ ],
+ "jasmine": [
+  "original",
+  "#8a4182"
+ ],
+ "java": [
+  "original",
+  "#EA2D2E"
+ ],
+ "javascript": [
+  "original",
+  "#f0db4f"
+ ],
+ "jeet": [
+  "original",
+  "#FF664A"
+ ],
+ "jekyll": [
+  "original",
+  "#000000"
+ ],
+ "jenkins": [
+  "original",
+  "#F0D6B7"
+ ],
+ "jest": [
+  "plain",
+  "#99425b"
+ ],
+ "jetbrains": [
+  "original",
+  "#FDCC21"
+ ],
+ "jetpackcompose": [
+  "original",
+  "#4285f4"
+ ],
+ "jira": [
+  "original",
+  "#2684ff"
+ ],
+ "jiraalign": [
+  "original",
+  "#2684FF"
+ ],
+ "jquery": [
+  "original",
+  "#0769ad"
+ ],
+ "json": [
+  "original",
+  "#505050"
+ ],
+ "jule": [
+  "original",
+  "#5f7389"
+ ],
+ "julia": [
+  "original",
+  "#28a745"
+ ],
+ "junit": [
+  "original",
+  "#dc514a"
+ ],
+ "jupyter": [
+  "original",
+  "#F37726"
+ ],
+ "k3os": [
+  "original",
+  "#fd824e"
+ ],
+ "k3s": [
+  "original",
+  "#ffc519"
+ ],
+ "k6": [
+  "original",
+  "#7D64FF"
+ ],
+ "kaggle": [
+  "original",
+  "#20BEFF"
+ ],
+ "karatelabs": [
+  "original",
+  "#000000"
+ ],
+ "karma": [
+  "original",
+  "#56c5a8"
+ ],
+ "kdeneon": [
+  "original",
+  "#21769a"
+ ],
+ "keras": [
+  "original",
+  "#d00000"
+ ],
+ "kibana": [
+  "original",
+  "#F04E98"
+ ],
+ "knexjs": [
+  "original",
+  "#e16426"
+ ],
+ "knockout": [
+  "plain-wordmark",
+  "#e42e16"
+ ],
+ "kotlin": [
+  "original",
+  "#c711e1"
+ ],
+ "krakenjs": [
+  "original",
+  "#0081C2"
+ ],
+ "ktor": [
+  "original",
+  "#fc801d"
+ ],
+ "kubernetes": [
+  "original",
+  "#326ce5"
+ ],
+ "labview": [
+  "original",
+  "#fed500"
+ ],
+ "laravel": [
+  "original",
+  "#f0513f"
+ ],
+ "latex": [
+  "original",
+  "#000000"
+ ],
+ "less": [
+  "plain-wordmark",
+  "#2a4d80"
+ ],
+ "linkedin": [
+  "original",
+  "#0076b2"
+ ],
+ "linux": [
+  "original",
+  "#000000"
+ ],
+ "liquibase": [
+  "original",
+  "#FF3C00"
+ ],
+ "livewire": [
+  "original",
+  "#FB70A9"
+ ],
+ "llvm": [
+  "original",
+  "#5A90B6"
+ ],
+ "lodash": [
+  "original",
+  "#000"
+ ],
+ "logstash": [
+  "original",
+  "#fec514"
+ ],
+ "lua": [
+  "original",
+  "#000080"
+ ],
+ "lumen": [
+  "original",
+  "#e54537"
+ ],
+ "magento": [
+  "original",
+  "#f26322"
+ ],
+ "mariadb": [
+  "original",
+  "#003545"
+ ],
+ "markdown": [
+  "original",
+  "#000000"
+ ],
+ "materializecss": [
+  "original",
+  "#EB7077"
+ ],
+ "materialui": [
+  "original",
+  "#1FA6CA"
+ ],
+ "matlab": [
+  "original",
+  "#6dd0c7"
+ ],
+ "matplotlib": [
+  "original",
+  "#11557C"
+ ],
+ "maven": [
+  "original",
+  "#e97826"
+ ],
+ "maya": [
+  "original",
+  "#149B9A"
+ ],
+ "meteor": [
+  "original",
+  "#df5052"
+ ],
+ "microsoftsqlserver": [
+  "original",
+  "#ee352c"
+ ],
+ "minitab": [
+  "original",
+  "#8dc63f"
+ ],
+ "mithril": [
+  "original",
+  "#010002"
+ ],
+ "mobx": [
+  "original",
+  "#e05e11"
+ ],
+ "mocha": [
+  "original",
+  "#8d6748"
+ ],
+ "modx": [
+  "original",
+  "#00decc"
+ ],
+ "moleculer": [
+  "original",
+  "#3cafce"
+ ],
+ "mongodb": [
+  "original",
+  "#4FAA41"
+ ],
+ "mongoose": [
+  "original",
+  "#860000"
+ ],
+ "moodle": [
+  "original",
+  "#F7931E"
+ ],
+ "msdos": [
+  "original",
+  "#000"
+ ],
+ "mysql": [
+  "original",
+  "#00618a"
+ ],
+ "nano": [
+  "original",
+  "#C8F"
+ ],
+ "neo4j": [
+  "original",
+  "#018BFF"
+ ],
+ "neovim": [
+  "original",
+  "#5fb950"
+ ],
+ "nestjs": [
+  "original",
+  "#df234f"
+ ],
+ "netlify": [
+  "original",
+  "#05BDBA"
+ ],
+ "networkx": [
+  "original",
+  "#2c7fb8"
+ ],
+ "nextjs": [
+  "original",
+  "#000"
+ ],
+ "nginx": [
+  "original",
+  "#090"
+ ],
+ "ngrx": [
+  "original",
+  "#412846"
+ ],
+ "nhibernate": [
+  "original",
+  "#903a36"
+ ],
+ "nim": [
+  "original",
+  "#ffe953"
+ ],
+ "nimble": [
+  "original",
+  "#f7e941"
+ ],
+ "nixos": [
+  "original",
+  "#5277C3"
+ ],
+ "nodejs": [
+  "original",
+  "#5fa04e"
+ ],
+ "nodemon": [
+  "original",
+  "#76d04b"
+ ],
+ "nodewebkit": [
+  "original",
+  "#3d3b47"
+ ],
+ "nomad": [
+  "original",
+  "#00ca8e"
+ ],
+ "norg": [
+  "original",
+  "#4878be"
+ ],
+ "notion": [
+  "original",
+  "#fff"
+ ],
+ "npm": [
+  "original-wordmark",
+  "#cb3837"
+ ],
+ "nuget": [
+  "original",
+  "#004880"
+ ],
+ "numpy": [
+  "original",
+  "#4dabcf"
+ ],
+ "nuxtjs": [
+  "original",
+  "#00c48d"
+ ],
+ "oauth": [
+  "original",
+  "#000000"
+ ],
+ "objectivec": [
+  "plain",
+  "#0b5a9d"
+ ],
+ "ocaml": [
+  "original",
+  "#F18803"
+ ],
+ "ohmyzsh": [
+  "original",
+  "#000000"
+ ],
+ "okta": [
+  "original",
+  "#0f82c2"
+ ],
+ "openal": [
+  "original",
+  "#7e000d"
+ ],
+ "openapi": [
+  "original",
+  "#91d400"
+ ],
+ "opencl": [
+  "original",
+  "#000"
+ ],
+ "opencv": [
+  "original",
+  "#128dff"
+ ],
+ "opengl": [
+  "original",
+  "#5586a4"
+ ],
+ "openstack": [
+  "original",
+  "#ed1944"
+ ],
+ "opensuse": [
+  "original",
+  "#73ba25"
+ ],
+ "opentelemetry": [
+  "original",
+  "#f5a800"
+ ],
+ "opera": [
+  "original",
+  "#f7192d"
+ ],
+ "oracle": [
+  "original",
+  "#EA1B22"
+ ],
+ "ory": [
+  "original",
+  "#5528ff"
+ ],
+ "p5js": [
+  "original",
+  "#ED225D"
+ ],
+ "packer": [
+  "original",
+  "#1d94dd"
+ ],
+ "pandas": [
+  "original",
+  "#130754"
+ ],
+ "perl": [
+  "original",
+  "#212177"
+ ],
+ "pfsense": [
+  "original",
+  "#000000"
+ ],
+ "phalcon": [
+  "original",
+  "#76c39b"
+ ],
+ "phoenix": [
+  "original",
+  "#FD4F00"
+ ],
+ "photonengine": [
+  "original",
+  "#004480"
+ ],
+ "photoshop": [
+  "original",
+  "#001e36"
+ ],
+ "php": [
+  "original",
+  "#777bb3"
+ ],
+ "phpstorm": [
+  "original",
+  "#b74af7"
+ ],
+ "playwright": [
+  "original",
+  "#2EAD33"
+ ],
+ "plotly": [
+  "original",
+  "#3d4c73"
+ ],
+ "pnpm": [
+  "original",
+  "#f9ad00"
+ ],
+ "podman": [
+  "original",
+  "#892ca0"
+ ],
+ "poetry": [
+  "original",
+  "#0080c5"
+ ],
+ "polygon": [
+  "original",
+  "#7950DD"
+ ],
+ "portainer": [
+  "original",
+  "#3BBCED"
+ ],
+ "postcss": [
+  "original",
+  "#DD3A0A"
+ ],
+ "postgresql": [
+  "original",
+  "#336791"
+ ],
+ "postman": [
+  "original",
+  "#f37036"
+ ],
+ "powershell": [
+  "original",
+  "#1E2A3A"
+ ],
+ "premierepro": [
+  "original",
+  "#2A0634"
+ ],
+ "prisma": [
+  "original",
+  "#2D3748"
+ ],
+ "processing": [
+  "original",
+  "#000000"
+ ],
+ "prolog": [
+  "original",
+  "#F46C30"
+ ],
+ "prometheus": [
+  "original",
+  "#e75225"
+ ],
+ "protractor": [
+  "original",
+  "#d51c2f"
+ ],
+ "pulsar": [
+  "original",
+  "#2c3e50"
+ ],
+ "pulumi": [
+  "original",
+  "#f6bf29"
+ ],
+ "puppeteer": [
+  "original",
+  "#00d8a2"
+ ],
+ "purescript": [
+  "original",
+  "#14161a"
+ ],
+ "putty": [
+  "original",
+  "#0000fc"
+ ],
+ "pycharm": [
+  "original",
+  "#21D789"
+ ],
+ "pypi": [
+  "original",
+  "#3775a9"
+ ],
+ "pyscript": [
+  "original-wordmark",
+  "#fda703"
+ ],
+ "pytest": [
+  "original",
+  "#009fe3"
+ ],
+ "python": [
+  "original",
+  "#ffd845"
+ ],
+ "pytorch": [
+  "original",
+  "#EE4C2C"
+ ],
+ "qodana": [
+  "original",
+  "#ff318c"
+ ],
+ "qt": [
+  "original",
+  "#41cd52"
+ ],
+ "quarkus": [
+  "original",
+  "#4695EB"
+ ],
+ "quasar": [
+  "original",
+  "#00b4ff"
+ ],
+ "qwik": [
+  "original",
+  "#18B6F6"
+ ],
+ "r": [
+  "original",
+  "#1f65b7"
+ ],
+ "rabbitmq": [
+  "original",
+  "#ff6600"
+ ],
+ "rails": [
+  "plain",
+  "#CC0000"
+ ],
+ "railway": [
+  "original",
+  "#fff"
+ ],
+ "rancher": [
+  "original",
+  "#2453FF"
+ ],
+ "raspberrypi": [
+  "original",
+  "#c51850"
+ ],
+ "reach": [
+  "original",
+  "#6AC6E7"
+ ],
+ "react": [
+  "original",
+  "#61dafb"
+ ],
+ "reactbootstrap": [
+  "original",
+  "#41e0fd"
+ ],
+ "reactnavigation": [
+  "original",
+  "#7b61c1"
+ ],
+ "readthedocs": [
+  "original",
+  "#32322A"
+ ],
+ "realm": [
+  "original",
+  "#6e60f9"
+ ],
+ "rect": [
+  "original",
+  "#262626"
+ ],
+ "redhat": [
+  "original",
+  "#e93442"
+ ],
+ "redis": [
+  "original",
+  "#d82c20"
+ ],
+ "redux": [
+  "original",
+  "#764abc"
+ ],
+ "renpy": [
+  "original",
+  "#ff7f7f"
+ ],
+ "replit": [
+  "original",
+  "#F26207"
+ ],
+ "rider": [
+  "original",
+  "#dd1265"
+ ],
+ "rocksdb": [
+  "original",
+  "#ffbe00"
+ ],
+ "rockylinux": [
+  "original",
+  "#10b982"
+ ],
+ "rollup": [
+  "original",
+  "#ff3333"
+ ],
+ "ros": [
+  "original",
+  "#21304c"
+ ],
+ "rspec": [
+  "original",
+  "#6de1fa"
+ ],
+ "rstudio": [
+  "original",
+  "#75aadb"
+ ],
+ "ruby": [
+  "original",
+  "#d91404"
+ ],
+ "rubymine": [
+  "original",
+  "#FC801D"
+ ],
+ "rust": [
+  "original",
+  "#000"
+ ],
+ "rxjs": [
+  "original",
+  "#df1c85"
+ ],
+ "safari": [
+  "original",
+  "#1B88CA"
+ ],
+ "salesforce": [
+  "original",
+  "#00a1e0"
+ ],
+ "sanity": [
+  "original",
+  "#F03E2F"
+ ],
+ "sass": [
+  "original",
+  "#cc6699"
+ ],
+ "scala": [
+  "original",
+  "#de3423"
+ ],
+ "scalingo": [
+  "original",
+  "#173aee"
+ ],
+ "scikitlearn": [
+  "original",
+  "#f89939"
+ ],
+ "sdl": [
+  "original",
+  "#173354"
+ ],
+ "selenium": [
+  "original",
+  "#CF0A2C"
+ ],
+ "sema": [
+  "original",
+  "#000"
+ ],
+ "sentry": [
+  "original",
+  "#362d59"
+ ],
+ "reactrouter": [
+  "original",
+  "#f44250"
+ ],
+ "sequelize": [
+  "original",
+  "#3b4b72"
+ ],
+ "shopware": [
+  "original",
+  "#179eff"
+ ],
+ "shotgrid": [
+  "original",
+  "#000000"
+ ],
+ "sketch": [
+  "original",
+  "#fdad00"
+ ],
+ "slack": [
+  "original",
+  "#2D333A"
+ ],
+ "socketio": [
+  "original",
+  "#010101"
+ ],
+ "solidity": [
+  "original",
+  "#383838"
+ ],
+ "solidjs": [
+  "original",
+  "#2c4f7c"
+ ],
+ "sonarqube": [
+  "original",
+  "#549dd0"
+ ],
+ "sourcetree": [
+  "original",
+  "#205081"
+ ],
+ "spack": [
+  "original",
+  "#0F3A80"
+ ],
+ "splunk": [
+  "original-wordmark",
+  "#0C1724"
+ ],
+ "spring": [
+  "original",
+  "#5FB832"
+ ],
+ "spss": [
+  "original",
+  "#cc1e4c"
+ ],
+ "spyder": [
+  "original",
+  "#8c0000"
+ ],
+ "sqlalchemy": [
+  "original",
+  "#333333"
+ ],
+ "sqldeveloper": [
+  "original",
+  "#adadad"
+ ],
+ "sqlite": [
+  "original",
+  "#0f80cc"
+ ],
+ "ssh": [
+  "original",
+  "#231F20"
+ ],
+ "stackoverflow": [
+  "original",
+  "#F58025"
+ ],
+ "stata": [
+  "original-wordmark",
+  "#195f92"
+ ],
+ "storybook": [
+  "original",
+  "#FF4785"
+ ],
+ "streamlit": [
+  "original",
+  "#7d353b"
+ ],
+ "stylus": [
+  "original",
+  "#333333"
+ ],
+ "subversion": [
+  "original",
+  "#809cc8"
+ ],
+ "supabase": [
+  "original",
+  "#3ecf8e"
+ ],
+ "svelte": [
+  "original",
+  "#ff3e00"
+ ],
+ "swagger": [
+  "original",
+  "#85ea2d"
+ ],
+ "swift": [
+  "original",
+  "#F05138"
+ ],
+ "swiper": [
+  "original",
+  "#0080FF"
+ ],
+ "symfony": [
+  "original",
+  "#1A171B"
+ ],
+ "tailwindcss": [
+  "original",
+  "#38bdf8"
+ ],
+ "tauri": [
+  "original",
+  "#FFC131"
+ ],
+ "tensorflow": [
+  "original",
+  "#ff6f00"
+ ],
+ "terraform": [
+  "original",
+  "#5c4ee5"
+ ],
+ "tex": [
+  "original",
+  "#000000"
+ ],
+ "thealgorithms": [
+  "original",
+  "#00BCB4"
+ ],
+ "threejs": [
+  "original",
+  "#000000"
+ ],
+ "titaniumsdk": [
+  "original",
+  "#bd222b"
+ ],
+ "tomcat": [
+  "original",
+  "#D1A41A"
+ ],
+ "tortoisegit": [
+  "original",
+  "#4b8eb4"
+ ],
+ "towergit": [
+  "original",
+  "#d18900"
+ ],
+ "traefikmesh": [
+  "original",
+  "#9D0FB0"
+ ],
+ "traefikproxy": [
+  "original",
+  "#24a1c1"
+ ],
+ "travis": [
+  "original",
+  "#2d3136"
+ ],
+ "trello": [
+  "original",
+  "#0052cc"
+ ],
+ "trpc": [
+  "original",
+  "#398ccb"
+ ],
+ "twitter": [
+  "original",
+  "#000"
+ ],
+ "typescript": [
+  "original",
+  "#007acc"
+ ],
+ "typo3": [
+  "original",
+  "#f49700"
+ ],
+ "ubuntu": [
+  "original",
+  "#e95420"
+ ],
+ "unifiedmodelinglanguage": [
+  "original",
+  "#452e7f"
+ ],
+ "unity": [
+  "original",
+  "#4d4d4d"
+ ],
+ "unix": [
+  "original",
+  "#4051b5"
+ ],
+ "unrealengine": [
+  "original",
+  "#000000"
+ ],
+ "uwsgi": [
+  "original",
+  "#bad05e"
+ ],
+ "v8": [
+  "original",
+  "#00C4CC"
+ ],
+ "vagrant": [
+  "original",
+  "#127eff"
+ ],
+ "vala": [
+  "original",
+  "#a56de2"
+ ],
+ "vault": [
+  "original",
+  "#ffd814"
+ ],
+ "vercel": [
+  "original",
+  "#000"
+ ],
+ "vertx": [
+  "original",
+  "#782a91"
+ ],
+ "vim": [
+  "original",
+  "#179a33"
+ ],
+ "visualbasic": [
+  "original",
+  "#004e8c"
+ ],
+ "visualstudio": [
+  "original",
+  "#52218a"
+ ],
+ "vite": [
+  "original",
+  "#006BFF"
+ ],
+ "vitejs": [
+  "original",
+  "#ffdd35"
+ ],
+ "vitess": [
+  "original",
+  "#f16827"
+ ],
+ "vitest": [
+  "original",
+  "#fcc72b"
+ ],
+ "vscode": [
+  "original",
+  "#3C99D4"
+ ],
+ "vsphere": [
+  "original",
+  "#0091da"
+ ],
+ "vuejs": [
+  "original",
+  "#41B883"
+ ],
+ "vuestorefront": [
+  "original",
+  "#5ecf7b"
+ ],
+ "vuetify": [
+  "original",
+  "#1697F6"
+ ],
+ "vyper": [
+  "original",
+  "#000000"
+ ],
+ "wasm": [
+  "original",
+  "#654ff0"
+ ],
+ "webflow": [
+  "original",
+  "#4353ff"
+ ],
+ "weblate": [
+  "original",
+  "#2eccaa"
+ ],
+ "webpack": [
+  "original",
+  "#1C78C0"
+ ],
+ "webstorm": [
+  "original",
+  "#07c3f2"
+ ],
+ "windows11": [
+  "original",
+  "#0078d4"
+ ],
+ "windows8": [
+  "original",
+  "#00adef"
+ ],
+ "woocommerce": [
+  "original",
+  "#7f54b3"
+ ],
+ "wordpress": [
+  "original",
+  "#494949"
+ ],
+ "xamarin": [
+  "original",
+  "#3498DB"
+ ],
+ "xcode": [
+  "original",
+  "#069CEC"
+ ],
+ "xd": [
+  "original",
+  "#470137"
+ ],
+ "xml": [
+  "original",
+  "#005fad"
+ ],
+ "yaml": [
+  "original",
+  "#cb171e"
+ ],
+ "yarn": [
+  "original",
+  "#2c8ebb"
+ ],
+ "yii": [
+  "original",
+  "#40b3d8"
+ ],
+ "yugabytedb": [
+  "original",
+  "#ff5f3b"
+ ],
+ "yunohost": [
+  "original",
+  "#ffffff"
+ ],
+ "zend": [
+  "original",
+  "#68b604"
+ ],
+ "zig": [
+  "original",
+  "#f7a41d"
+ ]
+}

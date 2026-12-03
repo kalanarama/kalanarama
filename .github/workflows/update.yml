@@ -1,0 +1,62 @@
+name: Refresh SUN profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'config.json'
+      - 'generate.py'
+      - 'studio/**'
+      - 'art/**'
+      - 'requirements.txt'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: sun-profile-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Build verified public profile
+        env:
+          SUN_READ_TOKEN: ${{ github.token }}
+        run: python generate.py --actions-auth
+      - name: Publish refreshed images on sun-assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$RUNNER_TEMP/sun-assets"
+          asset_ref='refs/heads/sun-assets'
+          previous=$(git ls-remote --heads origin "$asset_ref")
+          parent=HEAD
+          if [[ -n "$previous" ]]; then
+            git fetch --no-tags --depth=1 origin "$asset_ref"
+            parent=FETCH_HEAD
+          fi
+          git worktree add --detach "$output" "$parent"
+          for directory in assets data art/logos art/skill-icons; do
+            mkdir -p "$output/$directory"
+            rsync -a --delete "$directory/" "$output/$directory/"
+          done
+          install -D -m 0644 preview/index.html "$output/preview/index.html"
+          cp README.md "$output/README.md"
+          git -C "$output" add -- assets data preview/index.html README.md art/logos art/skill-icons
+          if ! git -C "$output" diff --cached --quiet; then
+            git -C "$output" -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Refresh public profile artwork and activity"
+          fi
+          git -C "$output" push origin "HEAD:$asset_ref"
