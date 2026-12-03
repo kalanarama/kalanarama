@@ -2,7 +2,7 @@ name: Refresh SUN profile
 on:
   workflow_dispatch:
   schedule:
-    - cron: '3-58/5 * * * *'
+    - cron: '*/5 * * * *'
   push:
     branches: [main]
     paths:

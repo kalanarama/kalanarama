@@ -102,7 +102,7 @@ git diff
 
 Saat penyerahan V4, akun GitHub terautentikasi adalah `kalanarama`, dengan izin **admin** dan **push** pada repository tujuan. Checkout publikasi disiapkan dengan nama **sun** serta alamat noreply berbasis ID akun **kalanarama**, untuk author dan committer. Sebelum memperbarui branch utama, cocokkan kedua identitas commit dengan akun pemilik. Publikasi awal memerlukan persetujuan pemilik.
 
-Workflow `Refresh SUN profile` memeriksa GitHub **setiap lima menit**, pada menit 03, 08, hingga 58 tiap jam. Perubahan konfigurasi atau generator juga memicu pemeriksaan, dan pemilik dapat menjalankannya dari tab **Actions**. GitHub dapat menunda jadwal saat sibuk. Hitungan kontribusi memakai 365 tanggal dari kalender publik GitHub sampai hari ini dalam WIB (`contribution_timezone`).
+Workflow `Refresh SUN profile` memeriksa GitHub **setiap lima menit**, pada menit 00, 05, hingga 55 tiap jam. Perubahan konfigurasi atau generator juga memicu pemeriksaan, dan pemilik dapat menjalankannya dari tab **Actions**. GitHub dapat menunda jadwal saat sibuk. Hitungan kontribusi memakai 365 tanggal dari kalender publik GitHub sampai hari ini dalam WIB (`contribution_timezone`).
 
 Setiap pemeriksaan dimulai dari snapshot terakhir di `sun-assets`. Statistik, bahasa, proyek pilihan, aktivitas, delapan commit terbaru, dan foto diperiksa dengan token bawaan Actions. Permintaan bahasa digabungkan, sedangkan permintaan GET memakai validator HTTP bila tersedia. Bila API membatasi atau gagal melengkapi data, profil tetap menyajikan snapshot lengkap terakhir. Waktu tunggu yang diberikan GitHub disimpan di cache Actions.
 
