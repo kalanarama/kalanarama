@@ -44,7 +44,7 @@
 
 ## The city I built this year
 
-<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="848" alt="Daily contribution city, 2025-12-14 to 2026-12-13. 361 contributions, 63 active days, busiest day 67."></picture></p>
+<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="848" alt="Daily contribution city, 2025-12-15 to 2026-12-14. 361 contributions, 63 active days, busiest day 67."></picture></p>
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/divider-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><source media="(max-width: 600px)" srcset="assets/divider-mobile.svg"><img src="assets/divider.svg" width="848" alt=""></picture></p>
 
