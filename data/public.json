@@ -5,6 +5,16 @@
   "followers": 3,
   "repos": [
     {
+      "full_name": "kalanarama/bara-surabaya",
+      "name": "bara-surabaya",
+      "html_url": "https://github.com/kalanarama/bara-surabaya",
+      "description": "Game edukasi Pertempuran 10 November 1945",
+      "language": null,
+      "stargazers_count": 0,
+      "fork": false,
+      "pushed_at": "2026-12-25T12:00:56Z"
+    },
+    {
       "full_name": "kalanarama/belajar-atp",
       "name": "belajar-atp",
       "html_url": "https://github.com/kalanarama/belajar-atp",
@@ -227,6 +237,7 @@
     }
   ],
   "repo_bytes": {
+    "kalanarama/bara-surabaya": {},
     "kalanarama/belajar-atp": {},
     "kalanarama/bintang-sport-system": {
       "PHP": 139153,
@@ -337,19 +348,25 @@
   },
   "pushes": [
     {
+      "repo": "kalanarama/bara-surabaya",
+      "at": "2026-12-25T12:00:56Z"
+    },
+    {
       "repo": "kalanarama/mountguard",
       "at": "2026-12-24T05:30:48Z"
     },
     {
       "repo": "kalanarama/belajar-atp",
       "at": "2026-12-18T08:08:48Z"
-    },
-    {
-      "repo": "kalanarama/pemrograman-mobile-task-3",
-      "at": "2026-11-02T14:47:05Z"
     }
   ],
   "commits": [
+    {
+      "repo": "kalanarama/bara-surabaya",
+      "sha": "486a56a385309120f660610b0fe72fc350e4b602",
+      "message": "Tambah README",
+      "date": "2026-12-25T12:00:56Z"
+    },
     {
       "repo": "kalanarama/mountguard",
       "sha": "91e28d6dba87b838d8d54ce42c8388e5ac84aa87",
@@ -390,12 +407,6 @@
       "repo": "kalanarama/mountguard",
       "sha": "7e5257d16bc757197b3f180754b8f3259f62c8c9",
       "message": "Tambah logo VISANTARA dan rapikan bagian kontak",
-      "date": "2026-12-24T05:15:48Z"
-    },
-    {
-      "repo": "kalanarama/mountguard",
-      "sha": "35411f70cc3315b73ac13c3ceb13cdd5d43404e1",
-      "message": "Perbaiki tulisan yang menumpuk dan lepaskan navbar dari gulir",
       "date": "2026-12-24T05:15:48Z"
     }
   ],
@@ -764,6 +775,6 @@
     "2026-12-22": 15,
     "2026-12-23": 0,
     "2026-12-24": 48,
-    "2026-12-25": 0
+    "2026-12-25": 2
   }
 }
