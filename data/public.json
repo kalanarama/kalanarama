@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "username": "kalanarama",
   "avatar_url": "https://avatars.githubusercontent.com/u/196208651?v=4",
   "followers": 3,
@@ -52,36 +52,6 @@
       "language": "Python",
       "stargazers_count": 0,
       "fork": false
-    },
-    {
-      "full_name": "kalanarama/LearnCSS_4A_0702",
-      "name": "LearnCSS_4A_0702",
-      "html_url": "https://github.com/kalanarama/LearnCSS_4A_0702",
-      "description": "Activity 2: CSS (Cascading Style Sheets)",
-      "language": "HTML",
-      "stargazers_count": 1,
-      "fork": false,
-      "pushed_at": "2026-04-28T15:32:27Z"
-    },
-    {
-      "full_name": "kalanarama/LearnHTML_4A_0702",
-      "name": "LearnHTML_4A_0702",
-      "html_url": "https://github.com/kalanarama/LearnHTML_4A_0702",
-      "description": null,
-      "language": "HTML",
-      "stargazers_count": 1,
-      "fork": false,
-      "pushed_at": "2026-04-26T08:19:59Z"
-    },
-    {
-      "full_name": "kalanarama/LearnjQuery_4A_0702",
-      "name": "LearnjQuery_4A_0702",
-      "html_url": "https://github.com/kalanarama/LearnjQuery_4A_0702",
-      "description": "Activity 4: Refactoring JavaScript Code into jQuery",
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "fork": false,
-      "pushed_at": "2026-05-17T06:40:35Z"
     },
     {
       "full_name": "kalanarama/lumiere-wedding-web",
@@ -164,16 +134,6 @@
       "pushed_at": "2026-10-09T18:14:15Z"
     },
     {
-      "full_name": "kalanarama/TodoWeb_4A_0702",
-      "name": "TodoWeb_4A_0702",
-      "html_url": "https://github.com/kalanarama/TodoWeb_4A_0702",
-      "description": "Activity 3: Dasar Pemrograman Javascript & DOM API",
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "fork": false,
-      "pushed_at": "2026-05-10T04:14:06Z"
-    },
-    {
       "full_name": "kalanarama/tugas-2-transformasi-2d",
       "name": "tugas-2-transformasi-2d",
       "html_url": "https://github.com/kalanarama/tugas-2-transformasi-2d",
@@ -249,19 +209,6 @@
       "Jupyter Notebook": 347311,
       "Python": 7655
     },
-    "kalanarama/LearnCSS_4A_0702": {
-      "HTML": 8451,
-      "CSS": 6903
-    },
-    "kalanarama/LearnHTML_4A_0702": {
-      "HTML": 4941,
-      "CSS": 1265
-    },
-    "kalanarama/LearnjQuery_4A_0702": {
-      "HTML": 1554,
-      "JavaScript": 3886,
-      "CSS": 2625
-    },
     "kalanarama/lumiere-wedding-web": {
       "HTML": 26691,
       "CSS": 8445,
@@ -318,11 +265,6 @@
       "HTML": 18515,
       "JavaScript": 29128
     },
-    "kalanarama/TodoWeb_4A_0702": {
-      "HTML": 1461,
-      "JavaScript": 4771,
-      "CSS": 2625
-    },
     "kalanarama/tugas-2-transformasi-2d": {
       "Python": 7939
     },
@@ -334,13 +276,13 @@
     "Blade": 452900,
     "Jupyter Notebook": 347311,
     "PHP": 211076,
-    "JavaScript": 94975,
-    "HTML": 79174,
+    "JavaScript": 86318,
     "C++": 75609,
     "Dart": 67075,
-    "CSS": 59481,
+    "HTML": 62767,
     "CMake": 59292,
     "Python": 46466,
+    "CSS": 46063,
     "Swift": 6108,
     "C": 4464,
     "Kotlin": 402,
@@ -411,7 +353,6 @@
     }
   ],
   "days": {
-    "2025-12-30": 0,
     "2025-12-31": 0,
     "2026-01-01": 0,
     "2026-01-02": 0,
@@ -519,7 +460,7 @@
     "2026-04-14": 0,
     "2026-04-15": 0,
     "2026-04-16": 0,
-    "2026-04-17": 2,
+    "2026-04-17": 1,
     "2026-04-18": 0,
     "2026-04-19": 0,
     "2026-04-20": 0,
@@ -530,7 +471,7 @@
     "2026-04-25": 0,
     "2026-04-26": 1,
     "2026-04-27": 0,
-    "2026-04-28": 2,
+    "2026-04-28": 1,
     "2026-04-29": 0,
     "2026-04-30": 0,
     "2026-05-01": 0,
@@ -541,14 +482,14 @@
     "2026-05-06": 0,
     "2026-05-07": 0,
     "2026-05-08": 0,
-    "2026-05-09": 1,
-    "2026-05-10": 67,
+    "2026-05-09": 0,
+    "2026-05-10": 35,
     "2026-05-11": 0,
     "2026-05-12": 0,
     "2026-05-13": 0,
     "2026-05-14": 0,
     "2026-05-15": 0,
-    "2026-05-16": 1,
+    "2026-05-16": 0,
     "2026-05-17": 2,
     "2026-05-18": 0,
     "2026-05-19": 0,
@@ -775,6 +716,7 @@
     "2026-12-26": 11,
     "2026-12-27": 9,
     "2026-12-28": 2,
-    "2026-12-29": 0
+    "2026-12-29": 1,
+    "2026-12-30": 1
   }
 }
