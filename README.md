@@ -8,7 +8,7 @@
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/divider-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><source media="(max-width: 600px)" srcset="assets/divider-mobile.svg"><img src="assets/divider.svg" width="848" alt=""></picture></p>
 
-<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/stats-mobile.svg"><img src="assets/stats.svg" width="848" alt="492 contributions, 15 public repositories, 11 stars, 3 followers."></picture></p>
+<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/stats-mobile.svg"><img src="assets/stats.svg" width="848" alt="496 contributions, 15 public repositories, 11 stars, 3 followers."></picture></p>
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/divider-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><source media="(max-width: 600px)" srcset="assets/divider-mobile.svg"><img src="assets/divider.svg" width="848" alt=""></picture></p>
 
@@ -44,7 +44,7 @@
 
 ## The city I built this year
 
-<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="848" alt="Daily contribution city, 2026-01-03 to 2027-01-02. 492 contributions, 75 active days, busiest day 48."></picture></p>
+<p align="left"><picture><source media="(max-width: 600px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="848" alt="Daily contribution city, 2026-01-03 to 2027-01-02. 496 contributions, 76 active days, busiest day 48."></picture></p>
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/divider-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-still.svg"><source media="(max-width: 600px)" srcset="assets/divider-mobile.svg"><img src="assets/divider.svg" width="848" alt=""></picture></p>
 
